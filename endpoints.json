@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "sequence": 1,
+  "published_at": "2026-11-28T04:15:00Z",
+  "updates": [
+    "https://download.astnetx.com"
+  ],
+  "licensing": [
+    "https://astreel.net/sn",
+    "https://ast.astreel.net/as"
+  ],
+  "pins": {},
+  "signature": "zTRbnlim+i2bna/Ragr7JNu3NXZ6ZwPDy/uhXL2cuwjzkl0XcyjwPcBQ3GZvKHCTSqbW7yWnVRFAXS6ZtgcNAg=="
+}
